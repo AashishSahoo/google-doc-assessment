@@ -1,0 +1,21 @@
+{
+  "name": "collab-docs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "api",
+    "app"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w api",
+    "dev:app": "npm run dev -w app",
+    "db": "npm run db -w api",
+    "test": "npm test -w api",
+    "build": "npm run build -w app",
+    "start": "npm start -w api"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
